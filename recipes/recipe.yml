@@ -21,6 +21,7 @@ modules:
     repos:
       - https://copr.fedorainfracloud.org/coprs/monkeygold/nautilus-open-any-terminal/repo/fedora-%OS_VERSION%/monkeygold-nautilus-open-any-terminal-fedora-%OS_VERSION%.repo
       - https://copr.fedorainfracloud.org/coprs/alternateved/keyd/repo/fedora-%OS_VERSION%/alternateved-keyd-fedora-%OS_VERSION%.repo
+      - https://copr.fedorainfracloud.org/coprs/pvermeer/chromebook-linux-audio/repo/fedora-%OS_VERSION%/pvermeer-chromebook-linux-audio-fedora-%OS_VERSION%.repo
     install:
       - gnome-console
       - gnome-backgrounds-extras
@@ -30,6 +31,7 @@ modules:
       - libgda-sqlite # for Pano
       - nautilus-open-any-terminal
       - keyd # for Chromebooks and other exotic keyboards
+      - chromebook-linux-audio # for Chromebooks for their audio to work properly
     remove:
       # example: removing firefox (in favor of the flatpak)
       # "firefox" is the main package, "firefox-langpacks" is a dependency
@@ -60,6 +62,7 @@ modules:
         - org.gnome.Calendar
         - org.gnome.Weather
         - org.gnome.Maps
+        - org.gnome.Contacts
         - org.gnome.font-viewer
         - org.gnome.Characters
         - org.gnome.baobab
