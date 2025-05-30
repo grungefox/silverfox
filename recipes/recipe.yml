@@ -24,7 +24,6 @@ modules:
       - https://copr.fedorainfracloud.org/coprs/pvermeer/chromebook-linux-audio/repo/fedora-%OS_VERSION%/pvermeer-chromebook-linux-audio-fedora-%OS_VERSION%.repo
     install:
       - gnome-console
-      - gnome-backgrounds-extras
       - hyfetch
       - fastfetch
       - libgda # for Pano
